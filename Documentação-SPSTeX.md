@@ -2,7 +2,7 @@
 
 Um projeto para diagramar artigos acadêmicos em TeX diretamente do Xml no formato [SciELO Publishing Schema](http://docs.scielo.org/projects/scielo-publishing-schema/pt_BR/1.3-branch/), com a ajuda da aplicação `jats2tex`. 
 
-Esta wiki fornece:
+O SPSTeX fornece:
 
 * Instruções de uso da apliação `jats2tex`;
 * Exemplos de templates LaTeX;
