@@ -1,6 +1,8 @@
 ## O que é o SPSTeX (SciELO Publishing Schema _Plus_ TeX)
 
-Um projeto para diagramar artigos acadêmicos em TeX diretamente do Xml no formato [SciELO Publishing Schema](http://docs.scielo.org/projects/scielo-publishing-schema/pt_BR/1.3-branch/), com a ajuda da aplicação `jats2tex`. O projeto está dividido em:
+Um projeto para diagramar artigos acadêmicos em TeX diretamente do Xml no formato [SciELO Publishing Schema](http://docs.scielo.org/projects/scielo-publishing-schema/pt_BR/1.3-branch/), com a ajuda da aplicação `jats2tex`. 
+
+Esta wiki fornece:
 
 * Instruções de uso da apliação `jats2tex`;
 * Exemplos de templates LaTeX;
