@@ -1,4 +1,8 @@
-# Convertendo jats para tex
+## O que é o SPS+TeX (SciELO Publishing Schema Plus TeX)
+
+Este projeto pretende criar maneiras de diagramar artigos acadêmicos em TeX diretamente do Xml gerado para o projeto SciELO. 
+
+## Para quem se destina este projeto
 
 Esta documentação foi escrita para um tipo de usuário administrador que deseja escrever um template jats2tex em yaml, experiente na edição de xml (SciELO Publishing Schema/jats), com noções de LaTeX, mas que não é desenvolvedor de software nem está familiarizado com linguagens e sintaxes de programação. 
 
