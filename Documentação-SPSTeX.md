@@ -9,7 +9,7 @@ O SPSTeX fornece:
 * Exemplos de templates jats2tex;
 * Descrição de todas as tags Xml do projeto SPS para conversão em TeX;
 
-## Para quem se destina este projeto
+## Para quem se destina
 
 Esta documentação foi escrita para um tipo de usuário administrador que deseja escrever um template jats2tex em yaml, experiente na edição de xml (SciELO Publishing Schema/jats), com noções de LaTeX, mas que não é desenvolvedor de software nem está familiarizado com linguagens e sintaxes de programação. 
 
