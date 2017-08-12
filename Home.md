@@ -1,0 +1,12 @@
+# Convertendo jats para tex
+
+Esta documentação foi escrita para um tipo de usuário administrador que deseja escrever um template jats2tex em yaml, experiente na edição de xml (SciELO Publishing Schema/jats) e com noções de LaTeX. 
+
+## Como começar
+
+* Para saber como funciona a ferramenta, acesse o site [jats2tex.beijaflor.io](https://jats2tex.beijaflor.io/)
+* Instale [o último release](https://github.com/beijaflor-io/jats2tex/releases);
+* Abra um terminal e verifique se o comando jats2tex está disponível;
+  * Tips: instale o terminal [cmder](http://cmder.net/) (windows) ou [terminator];(https://gnometerminator.blogspot.com.br/p/introduction.html) (linux);
+  * Tips: instale o editor de texto [sublime text](https://www.sublimetext.com/);
+* Para acessar a versão web localmente, digite no terminal `jats2tex-web` (linux) ou `jats2tex-web.exe` (windows). Abra o endereço [localhost:3000](http://localhost:3000/) em seu browser;
