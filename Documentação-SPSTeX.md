@@ -1,6 +1,11 @@
 ## O que é o SPS+TeX (SciELO Publishing Schema Plus TeX)
 
-Este projeto pretende criar maneiras de diagramar artigos acadêmicos em TeX diretamente do Xml gerado para o projeto SciELO. 
+Um projeto para diagramar artigos acadêmicos em TeX diretamente do Xml no formato [SciELO Publishing Schema](http://docs.scielo.org/projects/scielo-publishing-schema/pt_BR/1.3-branch/), com a ajuda da aplicação `jats2tex`. O projeto está dividido em:
+
+* Instruções de uso da apliação `jats2tex`;
+* Exemplos de templates LaTeX;
+* Exemplos de templates jats2tex;
+* Descrição de todas as tags Xml do projeto SPS para conversão em TeX;
 
 ## Para quem se destina este projeto
 
