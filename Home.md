@@ -1,6 +1,6 @@
 # Convertendo jats para tex
 
-Esta documentação foi escrita para um tipo de usuário administrador que deseja escrever um template jats2tex em yaml, experiente na edição de xml (SciELO Publishing Schema/jats) e com noções de LaTeX. 
+Esta documentação foi escrita para um tipo de usuário administrador que deseja escrever um template jats2tex em yaml, experiente na edição de xml (SciELO Publishing Schema/jats), com noções de LaTeX, mas que não é desenvolvedor de software nem está familiarizado com sintaxes de programação. 
 
 ## Como começar
 
